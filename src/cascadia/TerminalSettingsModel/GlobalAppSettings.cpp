@@ -197,6 +197,14 @@ void GlobalAppSettings::LayerJson(const Json::Value& json, const OriginTag origi
     {
         this->InitialRows(std::clamp(this->InitialRows(), 1, 999));
     }
+    if (this->HasMinimumRows()) 
+    {
+        this->MinimumRows(std::clamp(this->MinimumRows(), 1, 999));
+    }
+    if (this->HasMinimumCols())
+    {
+        this->MinimumCols(std::clamp(this->MinimumCols(), 1, 999));
+    }
     LayerActionsFrom(json, origin, true);
 
     // No need to update _fixupsAppliedDuringLoad here.

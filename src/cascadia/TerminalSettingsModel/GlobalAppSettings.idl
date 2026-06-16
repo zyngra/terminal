@@ -64,6 +64,8 @@ namespace Microsoft.Terminal.Settings.Model
 
         INHERITABLE_SETTING(Int32, InitialRows);
         INHERITABLE_SETTING(Int32, InitialCols);
+        INHERITABLE_SETTING(Int32, MinimumRows);
+        INHERITABLE_SETTING(Int32, MaximumRows);
         INHERITABLE_SETTING(Boolean, AlwaysShowTabs);
         INHERITABLE_SETTING(Boolean, ShowTabsFullscreen);
         INHERITABLE_SETTING(NewTabPosition, NewTabPosition);
